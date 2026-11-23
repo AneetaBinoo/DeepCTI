@@ -39,3 +39,6 @@ data/d7/curation/raw/
 
 # SACMAT reproduction: downloaded binaries and raw episode logs
 data/sacmat/cohort/raw/
+!scripts/sacmat/analysis/
+# raw episode lines are committed as results/sacmat/episodes_archive/episodes.tar.gz
+results/sacmat/episodes/

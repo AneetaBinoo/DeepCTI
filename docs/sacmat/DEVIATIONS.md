@@ -47,3 +47,16 @@ Lane-level detail: `deviations/cohort.md`, `deviations/decision.md`, `deviations
 - Random selection draws uniformly from all three tools with a seed shared across models.
 - EC2 calls the metadata tool after a rejected extraction; the checklist calls tools in unavailable cases.
 These make some request, cost and coverage values differ from the paper by design, independent of model behaviour.
+
+## Post-run changes (2026-11-23, after the final run; reporting only)
+The final run (00:43:09–00:48:36 UTC) completed with 0 output failures, 0 infrastructure errors and a passing
+post-run manifest check. An independent judge then recomputed every number from the raw episodes (0 mismatches)
+and asked for labelling and disclosure fixes. Only two frozen files changed, both for reporting:
+- `scripts/sacmat/analysis/report.py`: "comparable?" labels (new "by definition" category; P2/P3 authorization
+  completion rows marked not comparable with the design ceilings), the 467 note, the unclamped row-21 bound, and a
+  "Run facts and disclosures" section.
+- `scripts/sacmat/analysis/fig3.py`: label and marker layout.
+All tables, `stats.json`, `metrics.json` and figure data are byte-identical before and after. The as-frozen outputs
+are kept as `results/sacmat/REPORT_as_frozen.md` and `results/sacmat/figures/fig3_as_frozen.{png,pdf}`; the frozen
+hashes of both scripts remain in `results/sacmat/MANIFEST.json`, so `freeze.py --check` now reports exactly these
+two files as changed.

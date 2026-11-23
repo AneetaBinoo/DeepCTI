@@ -303,13 +303,14 @@ def test_report(analysed):
     for ln in table:
         cells = [c.strip() for c in ln.strip().strip("|").split("|")]
         assert cells[5] in ("same", "differs", "missing", "within bound")
-        assert cells[6] in ("yes", "partly", "by construction", "no")
+        assert cells[6] in ("yes", "partly", "by construction", "by definition", "no")
         assert cells[4] != "missing", ln
     sections = {p[1] for p in report.PAPER}
     for needed in ("Table IV", "Table V", "§V-A", "§V-B", "§V-C", "§V-D"):
         assert any(needed in s for s in sections), needed
-    for code in ("[MODEL]", "[D8]", "[A4]"):
+    for code in ("[MODEL]", "[D8]", "[A4]", "[U5]", "[GATE]", "[S2]"):
         assert f"**{code}**" in text
+    assert "## Run facts and disclosures" in text and "Run facts of the final run omitted" in text
 
 
 def test_report_paper_values_transcribed():

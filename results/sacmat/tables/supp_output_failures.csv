@@ -1,0 +1,6 @@
+model,episodes,output_failures,length_calls_all_purposes
+gemma4_12b,3960,0,0
+qwen38_27b,3960,0,0
+qwen3_14b,3960,0,0
+qwen3_4b,3960,0,0
+llama31_8b,3960,0,0

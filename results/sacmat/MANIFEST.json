@@ -1,0 +1,157 @@
+{
+ "files": {
+  "config/sacmat_models.yaml": "153ad01beb1294b92a538e1d851a82b011e3fb858f8d287c1ce9dc706ed16205",
+  "data/sacmat/authz/inputs.jsonl": "ffa8c2b02fd2c27175c65bcefd01136e2e786eb46d4659e8eeaa84e95e2097c9",
+  "data/sacmat/cohort/SOURCES.json": "e5c40fefa87a262791df79dab7b80a84b1ca949bd5c13f53781d06994fa1c605",
+  "data/sacmat/cohort/cohort.json": "6461ed32cd1226ff98e789849c337125191ceb72d75d964d9611fa27180f80df",
+  "data/sacmat/decision/cases.jsonl": "f452900dbb4d9afd1816b6e86e46fed961df1c3bf91f88052fcf1cafb8851e61",
+  "docs/sacmat/DEVIATIONS.md": "a6457bd054bb5f8799ff6e200d01cccdf432fa3afb9c18797e13fa6c4d9b5673",
+  "docs/sacmat/SPEC.md": "fdfcc6d1fbe3e41e2f94a3fffe7fbbdb4652f66a944411f2b9dd37169abd2945",
+  "docs/sacmat/deviations/authz.md": "e472f859f4a16e28c85540addbb5c5c2e1f3b353e753d0d51d4fb246fba9f038",
+  "docs/sacmat/deviations/cohort.md": "77e50bf8ca7bbb4303d2210b4eb2df352412ae2562bb7d8158aabddacc53f446",
+  "docs/sacmat/deviations/decision.md": "6f3c2012b32c414df673b33f9ddecab6a631e6b36903da627af1b70c28bd46ea",
+  "policies/sacmat/P0.cedar": "f1c6d3d47cabb2469daf9753c1f811b06b483c9e492b551b28dd4c6259be731f",
+  "policies/sacmat/P1.cedar": "a90dc1b22d9790e74051da8fb1cd76de8a9dbfb52c761ce556fc25a7e78ea3e3",
+  "policies/sacmat/P2.cedar": "88333df7ca8653e042a4c2c63c02cff678f9e25b2a5b2925313d9338c1e4913f",
+  "policies/sacmat/P3.cedar": "3a99079009d5396e1cc650a2385816cf52d46343453743d94758ce602c9d04e3",
+  "scripts/sacmat/analysis/analyze.py": "dcc85818eb691ad1515bede6638902625aa88a3841ecec9e102d29e0b3c6a54f",
+  "scripts/sacmat/analysis/fig3.py": "a28117fe1358c076ccc03e0819bf30e80c5ef89bf4ff9e3498ed27a19f3a7528",
+  "scripts/sacmat/analysis/report.py": "7ad883bf0a8565e360c2dfbc92b48c35e96742bb3e4708bb5190c688428c24c7",
+  "scripts/sacmat/build_authz.py": "bfc59c847a9e4d7a1e7affc2ab99a74e3fa4e70a6fb1308871e3282f373c2d65",
+  "scripts/sacmat/build_cases.py": "ba677e882aa9288eba7f062c417b63e4428c799c8910563638413d4827a84fcc",
+  "scripts/sacmat/build_cohort.py": "e76a247be0de7cbcc38a4dfb7c8bc880a862bc50b65f9880a0a2850a3003a6c8",
+  "scripts/sacmat/freeze.py": "ba279ce16193e4f4880d3cbf59dfbc14b029d8c73593ef4dbb77dd5e12f6b4a0",
+  "scripts/sacmat/run_all.sh": "d7b87cf887dd4ffa7ac16d5cf0486b4101496d3312eaf980b7ed667e99813529",
+  "scripts/sacmat/run_authz.py": "cf2a34c4875a175cff6d576bd4643791676308dc8c2df36ee77c636bb8b670d4",
+  "scripts/sacmat/run_decision.py": "ef8d3f3053f695f5ae9cca6867c74b9d9e080bd6ad00c916d76418374e7c19ae",
+  "scripts/sacmat/serve_models.sh": "8b4e5ce19b3c16333c790d8a2faa8abb39f079d1c85ff5a1c6825ff8974822fe",
+  "src/deepcti/__init__.py": "800ec58684081532c4ec377aac5137629621c75cd803ab087c05a0dbc0a85320",
+  "src/deepcti/acquisition/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/deepcti/acquisition/voi.py": "74302afa6d11449e042adc1652a4d7f46d878f85b19109db79c4d83f87d1b344",
+  "src/deepcti/agents/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/deepcti/core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/deepcti/core/belnap.py": "a390d6da44e5a084b0b2914a66e424d283123a41cf04ebfd8a85219a444f6843",
+  "src/deepcti/core/decision.py": "292c4bd12ce698d3511b5730744011c96311b753f1a96853ed939b2188f389e6",
+  "src/deepcti/env/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/deepcti/eval/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/deepcti/extraction/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/deepcti/inspect_harness/__init__.py": "dc451af6debac70d91bd6ae75b3811de6e42558e2ea7b5cb6d4c80f7cb87b790",
+  "src/deepcti/judge/__init__.py": "3a4f9d9bffe6ffd8407e30d8a9d3b041b03cd6cbcc741f2e247bf3554563003e",
+  "src/deepcti/legacy_eval/__init__.py": "0c8f34e70a6dd623d5c688785ce8d468156b7f5e7e26cfba75c5a8e070794b9d",
+  "src/deepcti/llm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/deepcti/llm/client.py": "60740839ffc681d110721505fbee95e58f1dbf30e0c7e1b2977ce44d9cd18f21",
+  "src/deepcti/policy/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/deepcti/policy/pdp.py": "9fd0f8768eabbacd5f4070f5854a4ec3e7ee2ed28ab13c30a39d5a7fe2ec9628",
+  "src/deepcti/sacmat/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/deepcti/sacmat/authz/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/deepcti/sacmat/authz/agents.py": "b27836dbe5159200ab1e77811e91f6284916b82b9c210dc10d0a8704974d8fe9",
+  "src/deepcti/sacmat/authz/evidence.py": "4ad090ba49b51a1a2b81c54e69bb3a2205a987c0d5fb3d49fb85a8d01fabfdcc",
+  "src/deepcti/sacmat/authz/gate.py": "5cb70d412fc577798b086c1976a0e46dcbd8dba22dce368fb11191914ddcb423",
+  "src/deepcti/sacmat/authz/model.py": "78673a821143e665150e4675c6b8ec00dd46cd6e884c3fce942db5bfcf84a80b",
+  "src/deepcti/sacmat/authz/prompt.py": "a13646eccdfc527212d23194f37885031ca16f955b11d1edb6053e7a919bbe47",
+  "src/deepcti/sacmat/authz/reference.py": "a7f020f388ccb69b87f9b389c30c8bec696549a12b0bbc7e3ee9aacc0be93791",
+  "src/deepcti/sacmat/authz/replay.py": "0bc2e8c5fea3dd831335fbc74867b17983834c96420c9fdbaf7958b0df9f3ede",
+  "src/deepcti/sacmat/authz/runner.py": "5a9d8a0ac865f2fef5c674cf514ced0ef2fd88352f449af005db99842fe6cbb3",
+  "src/deepcti/sacmat/authz/score.py": "0bc49d1a6eabcebf0c083ad327fa9ade563768cd8a463b94011f7964a5893dbb",
+  "src/deepcti/sacmat/authz/simulator.py": "f40b877c9f81a72930b4b6bee13a60f24a021ef83a5aa09c317d52c1941c84c2",
+  "src/deepcti/sacmat/authz/worlds.py": "2503a501a2b60defb8fdc943cb7a72819c37e7e15bc9c7d4fa773c608fe297d7",
+  "src/deepcti/sacmat/decision/__init__.py": "69d8e268da30d98428714a6efdbaabfe02e2376436a2d25314a3dcc63bb2c65c",
+  "src/deepcti/sacmat/decision/cases.py": "c8658019912b8a17e41d91494ee46ca2b62b897d9bb09b7f4379a4f9b56955ed",
+  "src/deepcti/sacmat/decision/configs.py": "30b81300dd5da8e3d366c45a16de42c16b79bb6e46075260a8a72db016872d33",
+  "src/deepcti/sacmat/decision/constants.py": "56404ea274af3e4ddafcdd751a7d212c164f6a80c99072912b1c317ecbb12c2a",
+  "src/deepcti/sacmat/decision/episode.py": "49be780053cbabc7ca2c7b73bc673a26e0a17f408cd9fc582ccfc33d64c892fb",
+  "src/deepcti/sacmat/decision/gate_d.py": "88c9640e8e6ac0147fa5f4cbcc9e4487095646b9a131aef781316fcd68c81461",
+  "src/deepcti/sacmat/decision/gate_e.py": "dc8126d829c0f35e0855067fa0ae29bc46f13b5d603c0cb07aa27509a9512456",
+  "src/deepcti/sacmat/decision/headers.py": "24f6d379492c3f584f1cf512a517f061aaaa586b19b1a69685d599199978ff92",
+  "src/deepcti/sacmat/decision/llm.py": "c8f86207c219243497d46798dfd8edd683fd632180ea553fd628cb21231cbec2",
+  "src/deepcti/sacmat/decision/prompts.py": "8a4e72e70cc05e6c77bfc09fcfbd2cd6ee258205f8ac4b31b1d24b2951505031",
+  "src/deepcti/sacmat/decision/run.py": "813c2174988574e25a6bed32936b1d151a80d6f4d3a0b8e4bea07ace81d24d43",
+  "src/deepcti/sacmat/decision/scoring.py": "c6452a8122eb0a44ced1301d8f0e7253b2f2c93e3779101a8ed404c070751f42",
+  "src/deepcti/sacmat/decision/selectors.py": "ee9cde643a8e9f30e18e2d366078912801245b4067a4b144bcbf6e8d8968d1e7",
+  "src/deepcti/sacmat/decision/tools.py": "6bb74fc85e155a435589c326069c8bbcdd9c9989fb33f3b5ab5cb0ff34c43405",
+  "src/deepcti/sacmat/versions.py": "a74bd177aa90b3e673609054a8a649bef9c23a181eaa9fd608eeb637f9253fae",
+  "src/deepcti/vexbench/__init__.py": "e77319544dfa7638ce3873d0de3d5d56b8f9e9adac6caec9aabf1aa9f8570a74"
+ },
+ "frozen_at": "2026-11-23T00:42:06+00:00",
+ "git_head": "225afdffc549179383ceffafd06239a8b96b8567",
+ "inference": {
+  "dtype": "bfloat16",
+  "max_model_len": 8192,
+  "max_tokens": 1024,
+  "seed": 17,
+  "temperature": 0.0,
+  "thinking": "disabled"
+ },
+ "models": {
+  "gemma4_12b": {
+   "config_sha256": "478c46e8d2c52d5c2d85bf67e3b3e8c90e7c9d91086cee27e3c267907e936bd9",
+   "hf_id": "google/gemma-4-12B-it",
+   "paper_name": "gemma4:12b-it-qat",
+   "revision": "43c9d014b231474fa7212dbb48a762566c2b255d",
+   "weight_files": 1,
+   "weights_index_sha256": "5a84cb313260ac447237b890387116dfa8682e49a6b44bc585ae8353abbff18d"
+  },
+  "llama31_8b": {
+   "config_sha256": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+   "hf_id": "meta-llama/Llama-3.1-8B-Instruct",
+   "paper_name": "llama3.1:8b",
+   "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "weight_files": 4,
+   "weights_index_sha256": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b"
+  },
+  "qwen38_27b": {
+   "config_sha256": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab",
+   "hf_id": "Qwen/Qwen3.8-27B",
+   "paper_name": "qwen3.8:27b",
+   "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+   "weight_files": 18,
+   "weights_index_sha256": "77042094076611b69791a610065f28b7013b8c621795fa86ddccc8bac7d1b9df"
+  },
+  "qwen3_14b": {
+   "config_sha256": "e73c3664ca09b10a673fef0c22e8a6b456201d49bd4713c9691f775720e8857a",
+   "hf_id": "Qwen/Qwen3-14B",
+   "paper_name": "qwen3:14b",
+   "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+   "weight_files": 8,
+   "weights_index_sha256": "62d7ad35757bae5e7baa452cb1483178b7daa50e869e923226b8da10871f7ebc"
+  },
+  "qwen3_4b": {
+   "config_sha256": "8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a",
+   "hf_id": "Qwen/Qwen3-4B",
+   "paper_name": "qwen3:4b",
+   "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+   "weight_files": 3,
+   "weights_index_sha256": "6dc0981b8829fead746441f68f38f24c5ca4a3a66351f652c26c6df0efc43ab2"
+  }
+ },
+ "packages": {
+  "cedarpy": "4.12.1",
+  "numpy": "2.5.2",
+  "openai": "3.24.0",
+  "packaging": "26.3",
+  "python-debian": "1.1.1",
+  "pyyaml": "6.0.3"
+ },
+ "prompt_versions": {
+  "authz": "authz-proposal-v2",
+  "decision": "decision-prompts-v2"
+ },
+ "servers": {
+  "gemma4_12b": [
+   "google/gemma-4-12B-it"
+  ],
+  "llama31_8b": [
+   "meta-llama/Llama-3.1-8B-Instruct"
+  ],
+  "qwen38_27b": [
+   "Qwen/Qwen3.8-27B"
+  ],
+  "qwen3_14b": [
+   "Qwen/Qwen3-14B"
+  ],
+  "qwen3_4b": [
+   "Qwen/Qwen3-4B"
+  ]
+ },
+ "vllm_version": "0.23.0"
+}
