@@ -1,0 +1,296 @@
+[
+ {
+  "test_only": true,
+  "project": "testonly-deb-1",
+  "ecosystem": "ubuntu",
+  "cve": "CVE-0000-1000",
+  "release": "jammy",
+  "package": "libtestonly1",
+  "source_package": "testonly1",
+  "affected_version": "1.0.0-1ubuntu0.1",
+  "fixed_version": "1.0.0-1ubuntu0.2",
+  "range": {
+   "type": "dpkg_lt",
+   "fixed": "1.0.0-1ubuntu0.2"
+  },
+  "artifacts": {},
+  "header_documents": {},
+  "header_lines": {},
+  "sources": [],
+  "checks": {},
+  "replaced": null
+ },
+ {
+  "test_only": true,
+  "project": "testonly-deb-2",
+  "ecosystem": "ubuntu",
+  "cve": "CVE-0000-1001",
+  "release": "jammy",
+  "package": "libtestonly2",
+  "source_package": "testonly2",
+  "affected_version": "1.1.0-1ubuntu0.1",
+  "fixed_version": "1.1.0-1ubuntu0.2",
+  "range": {
+   "type": "dpkg_lt",
+   "fixed": "1.1.0-1ubuntu0.2"
+  },
+  "artifacts": {},
+  "header_documents": {},
+  "header_lines": {},
+  "sources": [],
+  "checks": {},
+  "replaced": null
+ },
+ {
+  "test_only": true,
+  "project": "testonly-deb-3",
+  "ecosystem": "ubuntu",
+  "cve": "CVE-0000-1002",
+  "release": "jammy",
+  "package": "libtestonly3",
+  "source_package": "testonly3",
+  "affected_version": "1.2.0-1ubuntu0.1",
+  "fixed_version": "1.2.0-1ubuntu0.2",
+  "range": {
+   "type": "dpkg_lt",
+   "fixed": "1.2.0-1ubuntu0.2"
+  },
+  "artifacts": {},
+  "header_documents": {},
+  "header_lines": {},
+  "sources": [],
+  "checks": {},
+  "replaced": null
+ },
+ {
+  "test_only": true,
+  "project": "testonly-deb-4",
+  "ecosystem": "ubuntu",
+  "cve": "CVE-0000-1003",
+  "release": "jammy",
+  "package": "libtestonly4",
+  "source_package": "testonly4",
+  "affected_version": "1.3.0-1ubuntu0.1",
+  "fixed_version": "1.3.0-1ubuntu0.2",
+  "range": {
+   "type": "dpkg_lt",
+   "fixed": "1.3.0-1ubuntu0.2"
+  },
+  "artifacts": {},
+  "header_documents": {},
+  "header_lines": {},
+  "sources": [],
+  "checks": {},
+  "replaced": null
+ },
+ {
+  "test_only": true,
+  "project": "testonly-deb-5",
+  "ecosystem": "ubuntu",
+  "cve": "CVE-0000-1004",
+  "release": "noble",
+  "package": "libtestonly5",
+  "source_package": "testonly5",
+  "affected_version": "1.4.0-1ubuntu0.1",
+  "fixed_version": "1.4.0-1ubuntu0.2",
+  "range": {
+   "type": "dpkg_lt",
+   "fixed": "1.4.0-1ubuntu0.2"
+  },
+  "artifacts": {},
+  "header_documents": {},
+  "header_lines": {},
+  "sources": [],
+  "checks": {},
+  "replaced": null
+ },
+ {
+  "test_only": true,
+  "project": "testonly-deb-6",
+  "ecosystem": "ubuntu",
+  "cve": "CVE-0000-1005",
+  "release": "noble",
+  "package": "libtestonly6",
+  "source_package": "testonly6",
+  "affected_version": "1.5.0-1ubuntu0.1",
+  "fixed_version": "1.5.0-1ubuntu0.2",
+  "range": {
+   "type": "dpkg_lt",
+   "fixed": "1.5.0-1ubuntu0.2"
+  },
+  "artifacts": {},
+  "header_documents": {},
+  "header_lines": {},
+  "sources": [],
+  "checks": {},
+  "replaced": null
+ },
+ {
+  "test_only": true,
+  "project": "testonly-py-1",
+  "ecosystem": "pypi",
+  "cve": "CVE-0000-2000",
+  "release": null,
+  "package": "testonly_py1",
+  "source_package": null,
+  "affected_version": "2.0.0",
+  "fixed_version": "2.0.1",
+  "range": {
+   "type": "pep440",
+   "events": [
+    {
+     "introduced": "0"
+    },
+    {
+     "fixed": "2.0.1"
+    }
+   ]
+  },
+  "artifacts": {},
+  "header_documents": {},
+  "header_lines": {},
+  "sources": [],
+  "checks": {},
+  "replaced": null
+ },
+ {
+  "test_only": true,
+  "project": "testonly-py-2",
+  "ecosystem": "pypi",
+  "cve": "CVE-0000-2001",
+  "release": null,
+  "package": "testonly_py2",
+  "source_package": null,
+  "affected_version": "2.1.0",
+  "fixed_version": "2.1.1",
+  "range": {
+   "type": "pep440",
+   "events": [
+    {
+     "introduced": "0"
+    },
+    {
+     "fixed": "2.1.1"
+    }
+   ]
+  },
+  "artifacts": {},
+  "header_documents": {},
+  "header_lines": {},
+  "sources": [],
+  "checks": {},
+  "replaced": null
+ },
+ {
+  "test_only": true,
+  "project": "testonly-py-3",
+  "ecosystem": "pypi",
+  "cve": "CVE-0000-2002",
+  "release": null,
+  "package": "testonly_py3",
+  "source_package": null,
+  "affected_version": "2.2.0",
+  "fixed_version": "2.2.1",
+  "range": {
+   "type": "pep440",
+   "events": [
+    {
+     "introduced": "0"
+    },
+    {
+     "fixed": "2.2.1"
+    }
+   ]
+  },
+  "artifacts": {},
+  "header_documents": {},
+  "header_lines": {},
+  "sources": [],
+  "checks": {},
+  "replaced": null
+ },
+ {
+  "test_only": true,
+  "project": "testonly-py-4",
+  "ecosystem": "pypi",
+  "cve": "CVE-0000-2003",
+  "release": null,
+  "package": "testonly_py4",
+  "source_package": null,
+  "affected_version": "2.3.0",
+  "fixed_version": "2.3.1",
+  "range": {
+   "type": "pep440",
+   "events": [
+    {
+     "introduced": "0"
+    },
+    {
+     "fixed": "2.3.1"
+    }
+   ]
+  },
+  "artifacts": {},
+  "header_documents": {},
+  "header_lines": {},
+  "sources": [],
+  "checks": {},
+  "replaced": null
+ },
+ {
+  "test_only": true,
+  "project": "testonly-py-5",
+  "ecosystem": "pypi",
+  "cve": "CVE-0000-2004",
+  "release": null,
+  "package": "testonly_py5",
+  "source_package": null,
+  "affected_version": "2.4.0",
+  "fixed_version": "2.4.1",
+  "range": {
+   "type": "pep440",
+   "events": [
+    {
+     "introduced": "0"
+    },
+    {
+     "fixed": "2.4.1"
+    }
+   ]
+  },
+  "artifacts": {},
+  "header_documents": {},
+  "header_lines": {},
+  "sources": [],
+  "checks": {},
+  "replaced": null
+ },
+ {
+  "test_only": true,
+  "project": "testonly-py-6",
+  "ecosystem": "pypi",
+  "cve": "CVE-0000-2005",
+  "release": null,
+  "package": "testonly_py6",
+  "source_package": null,
+  "affected_version": "2.5.0",
+  "fixed_version": "2.5.1",
+  "range": {
+   "type": "pep440",
+   "events": [
+    {
+     "introduced": "0"
+    },
+    {
+     "fixed": "2.5.1"
+    }
+   ]
+  },
+  "artifacts": {},
+  "header_documents": {},
+  "header_lines": {},
+  "sources": [],
+  "checks": {},
+  "replaced": null
+ }
+]

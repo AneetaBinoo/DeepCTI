@@ -1,0 +1,93 @@
+{
+  "TEST_ONLY": true,
+  "WARNING": "SYNTHETIC TEST-ONLY FIXTURE for tests/sacmat. Fabricated packages, CVEs and documents. Never use for real runs; build_cases.py and run_decision.py refuse it without --allow-test-only.",
+  "projects": [
+    {
+      "project": "synthetic-deb",
+      "ecosystem": "ubuntu",
+      "cve": "CVE-0000-0001",
+      "release": "jammy",
+      "package": "libsynthetic1",
+      "source_package": "synthetic",
+      "affected_version": "1:1.2.3-1ubuntu0.1",
+      "fixed_version": "1:1.2.3-1ubuntu0.2",
+      "range": {
+        "type": "dpkg_lt",
+        "fixed": "1:1.2.3-1ubuntu0.2"
+      },
+      "artifacts": {
+        "affected": {
+          "filename": "TEST-ONLY",
+          "url": null,
+          "sha256": null,
+          "size": null
+        },
+        "fixed": {
+          "filename": "TEST-ONLY",
+          "url": null,
+          "sha256": null,
+          "size": null
+        }
+      },
+      "header_documents": {
+        "affected": "synthetic (1:1.2.3-1ubuntu0.1) jammy-security; urgency=medium\n\n  * SYNTHETIC TEST-ONLY ENTRY: not a real package or advisory.\n\n -- Test Maintainer <test@example.invalid>  Mon, 01 Jan 2024 00:00:00 +0000\n",
+        "fixed": "synthetic (1:1.2.3-1ubuntu0.2) jammy-security; urgency=medium\n\n  * SYNTHETIC TEST-ONLY ENTRY: SECURITY UPDATE (fake).\n    - CVE-0000-0001\n\n -- Test Maintainer <test@example.invalid>  Tue, 02 Jan 2024 00:00:00 +0000\n"
+      },
+      "header_lines": {
+        "affected": "synthetic (1:1.2.3-1ubuntu0.1) jammy-security; urgency=medium",
+        "fixed": "synthetic (1:1.2.3-1ubuntu0.2) jammy-security; urgency=medium"
+      },
+      "sources": [],
+      "checks": {},
+      "replaced": null,
+      "TEST_ONLY": true
+    },
+    {
+      "project": "synthetic-py",
+      "ecosystem": "pypi",
+      "cve": "CVE-0000-0002",
+      "release": null,
+      "package": "synthetic-py",
+      "source_package": "synthetic-py",
+      "affected_version": "2.0.1",
+      "fixed_version": "2.0.2",
+      "range": {
+        "type": "pep440",
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "2.0.2"
+          }
+        ]
+      },
+      "artifacts": {
+        "affected": {
+          "filename": "TEST-ONLY",
+          "url": null,
+          "sha256": null,
+          "size": null
+        },
+        "fixed": {
+          "filename": "TEST-ONLY",
+          "url": null,
+          "sha256": null,
+          "size": null
+        }
+      },
+      "header_documents": {
+        "affected": "Metadata-Version: 2.1\nName: synthetic-py\nVersion: 2.0.1\nSummary: SYNTHETIC TEST-ONLY package (not real)\nRequires-Python: >=3.9\n",
+        "fixed": "Metadata-Version: 2.1\nName: synthetic-py\nVersion: 2.0.2\nSummary: SYNTHETIC TEST-ONLY package (not real)\nRequires-Python: >=3.9\n"
+      },
+      "header_lines": {
+        "affected": "Version: 2.0.1",
+        "fixed": "Version: 2.0.2"
+      },
+      "sources": [],
+      "checks": {},
+      "replaced": null,
+      "TEST_ONLY": true
+    }
+  ]
+}

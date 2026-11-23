@@ -36,3 +36,6 @@ data/sealed/*.jsonl
 .renv/
 data/d7/hosts/
 data/d7/curation/raw/
+
+# SACMAT reproduction: downloaded binaries and raw episode logs
+data/sacmat/cohort/raw/
