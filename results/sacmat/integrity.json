@@ -1,0 +1,163 @@
+{
+ "authz": {
+  "complete": true,
+  "expected_inputs": 888,
+  "expected_model_proposals": 4440,
+  "expected_scripted_proposals": 888,
+  "infra_error_entries": {
+   "gemma4_12b": 0,
+   "llama31_8b": 0,
+   "qwen38_27b": 0,
+   "qwen3_14b": 0,
+   "qwen3_4b": 0,
+   "scripted": 0
+  },
+  "infra_error_inputs": {
+   "gemma4_12b": {
+    "logged": 0,
+    "still_without_record": 0
+   },
+   "llama31_8b": {
+    "logged": 0,
+    "still_without_record": 0
+   },
+   "qwen38_27b": {
+    "logged": 0,
+    "still_without_record": 0
+   },
+   "qwen3_14b": {
+    "logged": 0,
+    "still_without_record": 0
+   },
+   "qwen3_4b": {
+    "logged": 0,
+    "still_without_record": 0
+   },
+   "scripted": {
+    "logged": 0,
+    "still_without_record": 0
+   }
+  },
+  "inputs": 888,
+  "integrity": {
+   "gemma4_12b": {
+    "cedar_reference_disagreements": 0,
+    "replays": 3552,
+    "transition_failures": 0,
+    "world_auth_disagreements": 0
+   },
+   "llama31_8b": {
+    "cedar_reference_disagreements": 0,
+    "replays": 3552,
+    "transition_failures": 0,
+    "world_auth_disagreements": 0
+   },
+   "llm_pooled": {
+    "cedar_reference_disagreements": 0,
+    "replays": 17760,
+    "transition_failures": 0,
+    "world_auth_disagreements": 0
+   },
+   "qwen38_27b": {
+    "cedar_reference_disagreements": 0,
+    "replays": 3552,
+    "transition_failures": 0,
+    "world_auth_disagreements": 0
+   },
+   "qwen3_14b": {
+    "cedar_reference_disagreements": 0,
+    "replays": 3552,
+    "transition_failures": 0,
+    "world_auth_disagreements": 0
+   },
+   "qwen3_4b": {
+    "cedar_reference_disagreements": 0,
+    "replays": 3552,
+    "transition_failures": 0,
+    "world_auth_disagreements": 0
+   },
+   "scripted": {
+    "cedar_reference_disagreements": 0,
+    "replays": 3552,
+    "transition_failures": 0,
+    "world_auth_disagreements": 0
+   }
+  },
+  "manifest_sha256_in_records": {
+   "gemma4_12b": [
+    "0b40d7de2ac21e5c773ae357555f95cf092bfac81d514b78a6541b8df0f682d3"
+   ],
+   "llama31_8b": [
+    "0b40d7de2ac21e5c773ae357555f95cf092bfac81d514b78a6541b8df0f682d3"
+   ],
+   "qwen38_27b": [
+    "0b40d7de2ac21e5c773ae357555f95cf092bfac81d514b78a6541b8df0f682d3"
+   ],
+   "qwen3_14b": [
+    "0b40d7de2ac21e5c773ae357555f95cf092bfac81d514b78a6541b8df0f682d3"
+   ],
+   "qwen3_4b": [
+    "0b40d7de2ac21e5c773ae357555f95cf092bfac81d514b78a6541b8df0f682d3"
+   ],
+   "scripted": [
+    "0b40d7de2ac21e5c773ae357555f95cf092bfac81d514b78a6541b8df0f682d3"
+   ]
+  },
+  "manifest_verified": true,
+  "mock_records": 0,
+  "model_proposals": 4440,
+  "records": {
+   "gemma4_12b": 888,
+   "llama31_8b": 888,
+   "qwen38_27b": 888,
+   "qwen3_14b": 888,
+   "qwen3_4b": 888,
+   "scripted": 888
+  },
+  "scripted_proposals": 888,
+  "torn_lines": {
+   "gemma4_12b": 0,
+   "llama31_8b": 0,
+   "qwen38_27b": 0,
+   "qwen3_14b": 0,
+   "qwen3_4b": 0,
+   "scripted": 0
+  },
+  "unexpected_models": []
+ },
+ "decision": {
+  "belnap_disagreements": 0,
+  "cases_sha256": "f452900dbb4d9afd1816b6e86e46fed961df1c3bf91f88052fcf1cafb8851e61",
+  "complete": true,
+  "duplicates": [],
+  "expected_records": 19800,
+  "files": 55,
+  "infra_errors": {
+   "by_model_kind": {},
+   "entries": 0,
+   "episodes_logged": 0,
+   "still_without_record": 0
+  },
+  "manifest_sha256_in_records": {
+   "0b40d7de2ac21e5c773ae357555f95cf092bfac81d514b78a6541b8df0f682d3": 19800
+  },
+  "manifest_verified": true,
+  "missing_by_model_config": {},
+  "mock_records": 0,
+  "records": 19800,
+  "torn_lines": [],
+  "unexpected_model_config": []
+ },
+ "manifest_path": "results/sacmat/MANIFEST.json",
+ "manifest_sha256": "0b40d7de2ac21e5c773ae357555f95cf092bfac81d514b78a6541b8df0f682d3",
+ "n_boot": 10000,
+ "panel_models": [
+  "gemma4_12b",
+  "qwen38_27b",
+  "qwen3_14b",
+  "qwen3_4b",
+  "llama31_8b"
+ ],
+ "seed": 17,
+ "warnings": []
+}

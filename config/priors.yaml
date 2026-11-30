@@ -1,0 +1,8 @@
+estimated_on: dev
+p_present: 0.6064
+status:
+  vuln: 0.5287
+  fixed: 0.4655
+  notaff: 0.0057
+p_config_enabled: 0.7778
+q_service: 0.4046

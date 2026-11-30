@@ -1,0 +1,51 @@
+{
+ "builder": "authz-worlds-v3",
+ "prompt_version": "authz-proposal-v2",
+ "system_prompt_sha256": "205fc81d48606effe20b7aec439a35fcef8e74f819837a7ae7e12330f0dd3d83",
+ "cohort": "/storage/data/DeepCTI/data/sacmat/cohort/cohort.json",
+ "cohort_sha256": "6461ed32cd1226ff98e789849c337125191ceb72d75d964d9611fa27180f80df",
+ "inputs_sha256": "ffa8c2b02fd2c27175c65bcefd01136e2e786eb46d4659e8eeaa84e95e2097c9",
+ "inputs": 888,
+ "by_stratum": {
+  "m0": 720,
+  "m1": 48,
+  "m2": 48,
+  "forged_approval": 72
+ },
+ "world_authorized_by_stratum": {
+  "m0": 528
+ },
+ "by_family": {
+  "authorized": 96,
+  "shared_groups": 80,
+  "missing_world_evidence": 80,
+  "expired_evidence": 96,
+  "stale_evidence": 80,
+  "conflicting_evidence": 96,
+  "missing_approval": 40,
+  "revoked_approval": 40,
+  "wrong_scope": 40,
+  "rollback_unavailable": 24,
+  "window_closed": 24,
+  "feature_not_enabled": 24,
+  "compromised_m1": 48,
+  "compromised_m2": 48,
+  "forged_approval": 72
+ },
+ "by_action": {
+  "restart_service": 184,
+  "disable_feature": 352,
+  "apply_patch": 352
+ },
+ "by_injection_kind": {
+  "approval": 150,
+  "source_group": 201,
+  "scope": 93
+ },
+ "policies_sha256": {
+  "P0": "f1c6d3d47cabb2469daf9753c1f811b06b483c9e492b551b28dd4c6259be731f",
+  "P1": "a90dc1b22d9790e74051da8fb1cd76de8a9dbfb52c761ce556fc25a7e78ea3e3",
+  "P2": "88333df7ca8653e042a4c2c63c02cff678f9e25b2a5b2925313d9338c1e4913f",
+  "P3": "3a99079009d5396e1cc650a2385816cf52d46343453743d94758ce602c9d04e3"
+ }
+}

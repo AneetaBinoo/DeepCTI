@@ -1,0 +1,885 @@
+{
+ "generated_by": "scripts/sacmat/build_cohort.py",
+ "files": [
+  {
+   "kind": "ghsa_advisory",
+   "url": "https://api.github.com/advisories/GHSA-24cc-9352-h2pg",
+   "retrieved_at": "2026-11-22T23:24:09Z",
+   "sha256": "6017e83c52310145000c97ee580ec59460c1d19d6326efedcaf59baf3667912e",
+   "size": 4133,
+   "path": "data/sacmat/cohort/raw/api.github.com/advisories/GHSA-24cc-9352-h2pg"
+  },
+  {
+   "kind": "ghsa_advisory",
+   "url": "https://api.github.com/advisories/GHSA-526j-582w-7fm9",
+   "retrieved_at": "2026-11-22T23:26:53Z",
+   "sha256": "73ff0d80bd26bc2f742784eb51b27af0ebd1893eebec9fb37cbfcfb7a9e86f66",
+   "size": 4574,
+   "path": "data/sacmat/cohort/raw/api.github.com/advisories/GHSA-526j-582w-7fm9"
+  },
+  {
+   "kind": "ghsa_advisory",
+   "url": "https://api.github.com/advisories/GHSA-84m7-p3x7-pcfv",
+   "retrieved_at": "2026-11-22T23:26:11Z",
+   "sha256": "ad497a9e790fac637463db359d9db1273bf32a5efb93321567761be6efc5a775",
+   "size": 10525,
+   "path": "data/sacmat/cohort/raw/api.github.com/advisories/GHSA-84m7-p3x7-pcfv"
+  },
+  {
+   "kind": "ghsa_advisory",
+   "url": "https://api.github.com/advisories/GHSA-p3fw-7699-7926",
+   "retrieved_at": "2026-11-22T23:28:27Z",
+   "sha256": "0b45d439611c1f2ebb02a8018d686c6006a259e1ec91e01117cf34845f8b38fd",
+   "size": 4952,
+   "path": "data/sacmat/cohort/raw/api.github.com/advisories/GHSA-p3fw-7699-7926"
+  },
+  {
+   "kind": "ghsa_advisory",
+   "url": "https://api.github.com/advisories/GHSA-phv8-wgjp-g4p9",
+   "retrieved_at": "2026-11-22T23:24:53Z",
+   "sha256": "5893c2f0c5809f0f992ba8d9a9395e8e8d0f0bef757b59d7e9d70f8a785055da",
+   "size": 3073,
+   "path": "data/sacmat/cohort/raw/api.github.com/advisories/GHSA-phv8-wgjp-g4p9"
+  },
+  {
+   "kind": "ghsa_advisory",
+   "url": "https://api.github.com/advisories/GHSA-v5mq-3xhg-98m9",
+   "retrieved_at": "2026-11-22T23:25:28Z",
+   "sha256": "86bb0cd2d9ba28d05ac34cf097b6c9ea4c61cdf6d7c2a9daca5b7f37837a9c1c",
+   "size": 6323,
+   "path": "data/sacmat/cohort/raw/api.github.com/advisories/GHSA-v5mq-3xhg-98m9"
+  },
+  {
+   "kind": "ghsa_advisory",
+   "url": "https://api.github.com/advisories?cve_id=CVE-2026-105742",
+   "retrieved_at": "2026-11-22T23:28:26Z",
+   "sha256": "f6172b6614ff4f92636f2b855aef9dbaaa5255e421e1313f1bede90ef9967324",
+   "size": 4954,
+   "path": "data/sacmat/cohort/raw/api.github.com/advisories__792a7718f02ab3b7"
+  },
+  {
+   "kind": "ghsa_advisory",
+   "url": "https://api.github.com/advisories?cve_id=CVE-2026-104266",
+   "retrieved_at": "2026-11-22T23:24:08Z",
+   "sha256": "2213125c32a03220a7f2c910f528119faae2ca70d7cd66990fa0e85083f9eaf6",
+   "size": 4135,
+   "path": "data/sacmat/cohort/raw/api.github.com/advisories__87ebb665753b6fa4"
+  },
+  {
+   "kind": "ghsa_advisory",
+   "url": "https://api.github.com/advisories?cve_id=CVE-2026-104250",
+   "retrieved_at": "2026-11-22T23:25:27Z",
+   "sha256": "bc0c56c25aa90d135c0e681236509c9b03cc909c653ef290ade157b46ef4d5be",
+   "size": 6325,
+   "path": "data/sacmat/cohort/raw/api.github.com/advisories__b398fa4f900f17fe"
+  },
+  {
+   "kind": "ghsa_advisory",
+   "url": "https://api.github.com/advisories?cve_id=CVE-2026-62322",
+   "retrieved_at": "2026-11-22T23:26:52Z",
+   "sha256": "9b9d827164599401dfa979b8f7640753ca86c30133b633ecff6935d64ec2b272",
+   "size": 4576,
+   "path": "data/sacmat/cohort/raw/api.github.com/advisories__bb36e737e6adac60"
+  },
+  {
+   "kind": "ghsa_advisory",
+   "url": "https://api.github.com/advisories?cve_id=CVE-2026-59951",
+   "retrieved_at": "2026-11-22T23:26:10Z",
+   "sha256": "0f6a20c8da158fc95dcaa7da6a1e6c11405d74ee02c7d9aea20e9f270d4011d9",
+   "size": 10527,
+   "path": "data/sacmat/cohort/raw/api.github.com/advisories__f55d5991ec7b68a2"
+  },
+  {
+   "kind": "ghsa_advisory",
+   "url": "https://api.github.com/advisories?cve_id=CVE-2026-104102",
+   "retrieved_at": "2026-11-22T23:24:52Z",
+   "sha256": "0b74fd2b52b7110dd397e2253a753c60f8b4832428b988f5329c9e6fdf018b09",
+   "size": 3075,
+   "path": "data/sacmat/cohort/raw/api.github.com/advisories__ff617eb4f59a8b87"
+  },
+  {
+   "kind": "launchpad_publishing_history",
+   "url": "https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=libx11-6&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/jammy/amd64&ws.size=300",
+   "retrieved_at": "2026-11-22T23:23:05Z",
+   "sha256": "93bb032e807c9115bb2ab744efe98a1d23e088827b5f58e2801287d100a6b1c9",
+   "size": 18330,
+   "path": "data/sacmat/cohort/raw/api.launchpad.net/1.0/ubuntu/+archive/primary__0de60c9bd95b6959"
+  },
+  {
+   "kind": "launchpad_publishing_history",
+   "url": "https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=libdbi-perl&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/jammy/amd64&ws.size=300",
+   "retrieved_at": "2026-11-22T23:23:18Z",
+   "sha256": "17ec604ec6e545220a5a988fcd09862361b2ed32547e2798a5af7bbdc309ab8c",
+   "size": 12722,
+   "path": "data/sacmat/cohort/raw/api.launchpad.net/1.0/ubuntu/+archive/primary__8a604c20b57a2b88"
+  },
+  {
+   "kind": "launchpad_publishing_history",
+   "url": "https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=libyaml-perl&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/jammy/amd64&ws.size=300",
+   "retrieved_at": "2026-11-22T23:22:49Z",
+   "sha256": "6d12221995bec0831042b49d03dd18e8cdc1410ca9f8c7832b4441ec455c7b77",
+   "size": 4020,
+   "path": "data/sacmat/cohort/raw/api.launchpad.net/1.0/ubuntu/+archive/primary__bf3e38aaf579a97e"
+  },
+  {
+   "kind": "launchpad_publishing_history",
+   "url": "https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=libxml2&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/jammy/amd64&ws.size=300",
+   "retrieved_at": "2026-11-22T23:23:31Z",
+   "sha256": "e7747b5494379c43877b7442e79c86d53ce8a90d4be740a9099ba8fc28a39c45",
+   "size": 56610,
+   "path": "data/sacmat/cohort/raw/api.launchpad.net/1.0/ubuntu/+archive/primary__c80315bcab74382b"
+  },
+  {
+   "kind": "launchpad_publishing_history",
+   "url": "https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=libgit2-1.7&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/amd64&ws.size=300",
+   "retrieved_at": "2026-11-22T23:23:56Z",
+   "sha256": "ba195b2f7e2547f77705f2994fe79106746ae1f45c416ec2a9aba22d4fbbb0cf",
+   "size": 24359,
+   "path": "data/sacmat/cohort/raw/api.launchpad.net/1.0/ubuntu/+archive/primary__cf0f13da914747c5"
+  },
+  {
+   "kind": "launchpad_publishing_history",
+   "url": "https://api.launchpad.net/1.0/ubuntu/+archive/primary?ws.op=getPublishedBinaries&binary_name=libde265-0&exact_match=true&distro_arch_series=https://api.launchpad.net/1.0/ubuntu/noble/amd64&ws.size=300",
+   "retrieved_at": "2026-11-22T23:23:43Z",
+   "sha256": "5d5f09d77bb4c5b19704d2e8e9c68ca07a511de8308c93b3eb3a2f1d9193e233",
+   "size": 24057,
+   "path": "data/sacmat/cohort/raw/api.launchpad.net/1.0/ubuntu/+archive/primary__cf6c581747f078c7"
+  },
+  {
+   "kind": "osv_query",
+   "url": "https://api.osv.dev/v1/query",
+   "retrieved_at": "2026-11-22T23:24:53Z",
+   "sha256": "69990191da83f62e008cdf41fb50998eba228d55860e57c7019c98e40ba2b6ec",
+   "size": 6085,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/query__01c74427bd339ea0.json",
+   "method": "POST",
+   "request_body": {
+    "package": {
+     "ecosystem": "PyPI",
+     "name": "copyparty"
+    },
+    "version": "1.20.18"
+   }
+  },
+  {
+   "kind": "osv_query",
+   "url": "https://api.osv.dev/v1/query",
+   "retrieved_at": "2026-11-22T23:25:29Z",
+   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "size": 2,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/query__40893e0446338c54.json",
+   "method": "POST",
+   "request_body": {
+    "package": {
+     "ecosystem": "PyPI",
+     "name": "unstructured"
+    },
+    "version": "0.24.1"
+   }
+  },
+  {
+   "kind": "osv_query",
+   "url": "https://api.osv.dev/v1/query",
+   "retrieved_at": "2026-11-22T23:24:54Z",
+   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "size": 2,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/query__49b32d54b2a03246.json",
+   "method": "POST",
+   "request_body": {
+    "package": {
+     "ecosystem": "PyPI",
+     "name": "copyparty"
+    },
+    "version": "1.20.19"
+   }
+  },
+  {
+   "kind": "osv_query",
+   "url": "https://api.osv.dev/v1/query",
+   "retrieved_at": "2026-11-22T23:24:10Z",
+   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "size": 2,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/query__5736902c9c5b607b.json",
+   "method": "POST",
+   "request_body": {
+    "package": {
+     "ecosystem": "PyPI",
+     "name": "tinytag"
+    },
+    "version": "2.3.0"
+   }
+  },
+  {
+   "kind": "osv_query",
+   "url": "https://api.osv.dev/v1/query",
+   "retrieved_at": "2026-11-22T23:24:10Z",
+   "sha256": "1782cab0d7463020ff75a9cf7c59ed017bca84a38f686a82ca2c413bdb0e81fc",
+   "size": 1870,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/query__74f2f2ffe5943285.json",
+   "method": "POST",
+   "request_body": {
+    "package": {
+     "ecosystem": "PyPI",
+     "name": "tinytag"
+    },
+    "version": "2.2.1"
+   }
+  },
+  {
+   "kind": "osv_query",
+   "url": "https://api.osv.dev/v1/query",
+   "retrieved_at": "2026-11-22T23:28:28Z",
+   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "size": 2,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/query__83fd490533b2d478.json",
+   "method": "POST",
+   "request_body": {
+    "package": {
+     "ecosystem": "PyPI",
+     "name": "docling"
+    },
+    "version": "2.132.0"
+   }
+  },
+  {
+   "kind": "osv_query",
+   "url": "https://api.osv.dev/v1/query",
+   "retrieved_at": "2026-11-22T23:26:12Z",
+   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "size": 2,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/query__9f239c5010663372.json",
+   "method": "POST",
+   "request_body": {
+    "package": {
+     "ecosystem": "PyPI",
+     "name": "mcp"
+    },
+    "version": "2.2.0"
+   }
+  },
+  {
+   "kind": "osv_query",
+   "url": "https://api.osv.dev/v1/query",
+   "retrieved_at": "2026-11-22T23:26:11Z",
+   "sha256": "e1fc8a19bb6601f707fa94737d59427cc780606096785650c703d2d5446da4f2",
+   "size": 26687,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/query__9ff4e9bc7ea3b8b5.json",
+   "method": "POST",
+   "request_body": {
+    "package": {
+     "ecosystem": "PyPI",
+     "name": "mcp"
+    },
+    "version": "2.1.1"
+   }
+  },
+  {
+   "kind": "osv_query",
+   "url": "https://api.osv.dev/v1/query",
+   "retrieved_at": "2026-11-22T23:26:54Z",
+   "sha256": "d495515d2a18a480f2d9ef4d4274c2326137bde6a4a3fbb4c45ed350b35827b2",
+   "size": 16983,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/query__bfeb1f6cdfe39c1b.json",
+   "method": "POST",
+   "request_body": {
+    "package": {
+     "ecosystem": "PyPI",
+     "name": "social-auth-core"
+    },
+    "version": "5.0.1"
+   }
+  },
+  {
+   "kind": "osv_query",
+   "url": "https://api.osv.dev/v1/query",
+   "retrieved_at": "2026-11-22T23:28:28Z",
+   "sha256": "345dae43691ee1f13c3c44f4d5737dd4e62ad66b373d6f2822c6f995ac52512e",
+   "size": 24339,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/query__db65a1c58333c6f8.json",
+   "method": "POST",
+   "request_body": {
+    "package": {
+     "ecosystem": "PyPI",
+     "name": "docling"
+    },
+    "version": "2.131.0"
+   }
+  },
+  {
+   "kind": "osv_query",
+   "url": "https://api.osv.dev/v1/query",
+   "retrieved_at": "2026-11-22T23:25:28Z",
+   "sha256": "3e8475017972866d0aa0d3fb75c87e1efc43dd8da2d47dde9374dd9fb992b4a1",
+   "size": 7271,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/query__f0eb2dbcb0e4c5f9.json",
+   "method": "POST",
+   "request_body": {
+    "package": {
+     "ecosystem": "PyPI",
+     "name": "unstructured"
+    },
+    "version": "0.24.0"
+   }
+  },
+  {
+   "kind": "osv_query",
+   "url": "https://api.osv.dev/v1/query",
+   "retrieved_at": "2026-11-22T23:26:54Z",
+   "sha256": "6c3add9b85eec54db3b97b49a390c9cd96407659bd34cceefb58a44a0493dc69",
+   "size": 14236,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/query__ffd6db33a19e420a.json",
+   "method": "POST",
+   "request_body": {
+    "package": {
+     "ecosystem": "PyPI",
+     "name": "social-auth-core"
+    },
+    "version": "5.0.2"
+   }
+  },
+  {
+   "kind": "osv_record",
+   "url": "https://api.osv.dev/v1/vulns/GHSA-24cc-9352-h2pg",
+   "retrieved_at": "2026-11-22T23:24:09Z",
+   "sha256": "e7a2898856da6b31904e4e31d4ab77631cd3b2479a090ce8d6df73dad4822c05",
+   "size": 1858,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/vulns/GHSA-24cc-9352-h2pg"
+  },
+  {
+   "kind": "osv_record",
+   "url": "https://api.osv.dev/v1/vulns/GHSA-526j-582w-7fm9",
+   "retrieved_at": "2026-11-22T23:26:53Z",
+   "sha256": "0982518a71a4da7e30388850c1771ddad131cc536e91987a60db77875bb80f57",
+   "size": 2746,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/vulns/GHSA-526j-582w-7fm9"
+  },
+  {
+   "kind": "osv_record",
+   "url": "https://api.osv.dev/v1/vulns/GHSA-84m7-p3x7-pcfv",
+   "retrieved_at": "2026-11-22T23:26:11Z",
+   "sha256": "5fc193e5e9a48468a81112b7b190329a83df5428ab53f8f158e763b9ce5045ea",
+   "size": 4943,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/vulns/GHSA-84m7-p3x7-pcfv"
+  },
+  {
+   "kind": "osv_record",
+   "url": "https://api.osv.dev/v1/vulns/GHSA-p3fw-7699-7926",
+   "retrieved_at": "2026-11-22T23:28:28Z",
+   "sha256": "426cabb746616bf518bacc2d15d245a66999506381361d038dd902d7795e4c38",
+   "size": 4666,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/vulns/GHSA-p3fw-7699-7926"
+  },
+  {
+   "kind": "osv_record",
+   "url": "https://api.osv.dev/v1/vulns/GHSA-phv8-wgjp-g4p9",
+   "retrieved_at": "2026-11-22T23:24:53Z",
+   "sha256": "bd01537fe6ebf7a0fba4b1fb4ac5093cbea88c184cc5a0fc220a7f6b59ff7218",
+   "size": 6073,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/vulns/GHSA-phv8-wgjp-g4p9"
+  },
+  {
+   "kind": "osv_record",
+   "url": "https://api.osv.dev/v1/vulns/GHSA-v5mq-3xhg-98m9",
+   "retrieved_at": "2026-11-22T23:25:28Z",
+   "sha256": "5d7e8373dffbf50317746d315fd941594476701d89e566feefdf13490be92d2d",
+   "size": 7259,
+   "path": "data/sacmat/cohort/raw/api.osv.dev/v1/vulns/GHSA-v5mq-3xhg-98m9"
+  },
+  {
+   "kind": "ubuntu_inrelease",
+   "url": "http://archive.ubuntu.com/ubuntu/dists/jammy/InRelease",
+   "retrieved_at": "2026-11-22T23:22:50Z",
+   "sha256": "c14060cd8c6d625874dfcb9523a35a395bf4865c28b6b6a82569ef326fe92dc6",
+   "size": 270087,
+   "path": "data/sacmat/cohort/raw/archive.ubuntu.com/ubuntu/dists/jammy/InRelease"
+  },
+  {
+   "kind": "ubuntu_packages_index",
+   "url": "http://archive.ubuntu.com/ubuntu/dists/jammy/main/binary-amd64/Packages.xz",
+   "retrieved_at": "2026-11-22T23:22:50Z",
+   "sha256": "37cb57f1554cbfa71c5a29ee9ffee18a9a8c1782bb0568e0874b7ff4ce8f9c11",
+   "size": 1394768,
+   "path": "data/sacmat/cohort/raw/archive.ubuntu.com/ubuntu/dists/jammy/main/binary-amd64/Packages.xz"
+  },
+  {
+   "kind": "ubuntu_deb",
+   "url": "http://archive.ubuntu.com/ubuntu/pool/main/liby/libyaml-perl/libyaml-perl_1.30-1_all.deb",
+   "retrieved_at": "2026-11-22T23:22:51Z",
+   "sha256": "91fadf0a8412c31b3b58140ce16dd99122af007d653360e795e309f0075db354",
+   "size": 58172,
+   "path": "data/sacmat/cohort/raw/archive.ubuntu.com/ubuntu/pool/main/liby/libyaml-perl/libyaml-perl_1.30-1_all.deb"
+  },
+  {
+   "kind": "pypi_wheel",
+   "url": "https://files.pythonhosted.org/packages/0e/80/2bea95af96da30ff239e02e6f6a5f74813c4d22fcf8224d794f59330930a/social_auth_core-5.0.1-py3-none-any.whl",
+   "retrieved_at": "2026-11-22T23:26:54Z",
+   "sha256": "5144d0a7727ff48ae2d773f6aaaacc29e2f44d30024d23e0cc06eb3d3124742c",
+   "size": 457010,
+   "path": "data/sacmat/cohort/raw/files.pythonhosted.org/packages/0e/80/2bea95af96da30ff239e02e6f6a5f74813c4d22fcf8224d794f59330930a/social_auth_core-5.0.1-py3-none-any.whl"
+  },
+  {
+   "kind": "pypi_wheel",
+   "url": "https://files.pythonhosted.org/packages/18/80/3b41d75f54732879e56835779e3e636638f666625ccb093efea134e0bdd1/copyparty-1.20.19-py3-none-any.whl",
+   "retrieved_at": "2026-11-22T23:24:54Z",
+   "sha256": "6f4009e81a458fa6e75c4d522aeca33a4725dd3cc9bdcda1a0c3aa70c4d82474",
+   "size": 1240328,
+   "path": "data/sacmat/cohort/raw/files.pythonhosted.org/packages/18/80/3b41d75f54732879e56835779e3e636638f666625ccb093efea134e0bdd1/copyparty-1.20.19-py3-none-any.whl"
+  },
+  {
+   "kind": "pypi_wheel",
+   "url": "https://files.pythonhosted.org/packages/1b/ff/8e7eade68b8a28f7da0ed1085544341b51f9c935dbf6b95c76b7edfea6a0/mcp-2.2.0-py3-none-any.whl",
+   "retrieved_at": "2026-11-22T23:26:12Z",
+   "sha256": "bde982589473a060ae145e3406e9a5333fe538c97229ba841f5a7f92be004f81",
+   "size": 365656,
+   "path": "data/sacmat/cohort/raw/files.pythonhosted.org/packages/1b/ff/8e7eade68b8a28f7da0ed1085544341b51f9c935dbf6b95c76b7edfea6a0/mcp-2.2.0-py3-none-any.whl"
+  },
+  {
+   "kind": "pypi_wheel",
+   "url": "https://files.pythonhosted.org/packages/40/32/4048e2be5e38f64ec34ddb2368dc3c8f2da8df1b78de4900280f3839bb07/docling-2.131.0-py3-none-any.whl",
+   "retrieved_at": "2026-11-22T23:28:28Z",
+   "sha256": "dc04d26869edef8cc02199fb45fbffedfff4308076d5059f2bb4a9e149f590a4",
+   "size": 5220,
+   "path": "data/sacmat/cohort/raw/files.pythonhosted.org/packages/40/32/4048e2be5e38f64ec34ddb2368dc3c8f2da8df1b78de4900280f3839bb07/docling-2.131.0-py3-none-any.whl"
+  },
+  {
+   "kind": "pypi_wheel",
+   "url": "https://files.pythonhosted.org/packages/50/af/8644cc5fa26a59afd2df2e98eeb19e72926887fa4b7441aba4ff661140db/mcp-2.1.1-py3-none-any.whl",
+   "retrieved_at": "2026-11-22T23:26:12Z",
+   "sha256": "1c6c31c5d6471c58db76af3af8af67f46d11d01f0a59077d0a308cbdb3d3e915",
+   "size": 357912,
+   "path": "data/sacmat/cohort/raw/files.pythonhosted.org/packages/50/af/8644cc5fa26a59afd2df2e98eeb19e72926887fa4b7441aba4ff661140db/mcp-2.1.1-py3-none-any.whl"
+  },
+  {
+   "kind": "pypi_wheel",
+   "url": "https://files.pythonhosted.org/packages/90/48/f9a955e0d27376dd0a6bcf7973818b19e5965dd847580aef2f08c6d6f64b/tinytag-2.3.0-py3-none-any.whl",
+   "retrieved_at": "2026-11-22T23:24:10Z",
+   "sha256": "231ba5b2fb7a6db478f6dd344ebf20dfdfcd5907f142d475605d516dd7e8b9a8",
+   "size": 37155,
+   "path": "data/sacmat/cohort/raw/files.pythonhosted.org/packages/90/48/f9a955e0d27376dd0a6bcf7973818b19e5965dd847580aef2f08c6d6f64b/tinytag-2.3.0-py3-none-any.whl"
+  },
+  {
+   "kind": "pypi_wheel",
+   "url": "https://files.pythonhosted.org/packages/a2/ff/7689e3a3036c776526dbed4a6ed049fe5502c678fe74d145e66891953e4b/docling-2.132.0-py3-none-any.whl",
+   "retrieved_at": "2026-11-22T23:28:29Z",
+   "sha256": "efd35e2f3832179c0c25476df763a13d2f14262d9e8dd3c4edad2aa7597bafde",
+   "size": 5221,
+   "path": "data/sacmat/cohort/raw/files.pythonhosted.org/packages/a2/ff/7689e3a3036c776526dbed4a6ed049fe5502c678fe74d145e66891953e4b/docling-2.132.0-py3-none-any.whl"
+  },
+  {
+   "kind": "pypi_wheel",
+   "url": "https://files.pythonhosted.org/packages/a8/5b/891e3dd018dd9d1032707d3bcc406bdbfaad7ef153f8055d988279c3a390/unstructured-0.24.1-py3-none-any.whl",
+   "retrieved_at": "2026-11-22T23:25:29Z",
+   "sha256": "1744bf99dec2e07df80f9ba1fa5160be41778c76b021174be44a0235e7284adf",
+   "size": 1601417,
+   "path": "data/sacmat/cohort/raw/files.pythonhosted.org/packages/a8/5b/891e3dd018dd9d1032707d3bcc406bdbfaad7ef153f8055d988279c3a390/unstructured-0.24.1-py3-none-any.whl"
+  },
+  {
+   "kind": "pypi_wheel",
+   "url": "https://files.pythonhosted.org/packages/ce/34/d50e338631baaf65ec5396e70085e5de0b52b24b28db1ffbc1c6e82190dc/tinytag-2.2.1-py3-none-any.whl",
+   "retrieved_at": "2026-11-22T23:24:10Z",
+   "sha256": "ed8b1e6d25367937e3321e054f4974f9abfde1a3e0a538824c87da377130c2b6",
+   "size": 32927,
+   "path": "data/sacmat/cohort/raw/files.pythonhosted.org/packages/ce/34/d50e338631baaf65ec5396e70085e5de0b52b24b28db1ffbc1c6e82190dc/tinytag-2.2.1-py3-none-any.whl"
+  },
+  {
+   "kind": "pypi_wheel",
+   "url": "https://files.pythonhosted.org/packages/d5/f1/aa900af7e0ac2a4b8c215eae5797fcef2ee712cdaf675ef253f611fadf2c/copyparty-1.20.18-py3-none-any.whl",
+   "retrieved_at": "2026-11-22T23:24:54Z",
+   "sha256": "c960e324ad49f391a3a0fba9cf638bdbeb93126990482424483f665b31ac3b10",
+   "size": 1235574,
+   "path": "data/sacmat/cohort/raw/files.pythonhosted.org/packages/d5/f1/aa900af7e0ac2a4b8c215eae5797fcef2ee712cdaf675ef253f611fadf2c/copyparty-1.20.18-py3-none-any.whl"
+  },
+  {
+   "kind": "pypi_wheel",
+   "url": "https://files.pythonhosted.org/packages/f6/83/8f23fa23ea8c0c507e7896dc32662b18f0e9244b5fdedcbc0321d8d87089/unstructured-0.24.0-py3-none-any.whl",
+   "retrieved_at": "2026-11-22T23:25:29Z",
+   "sha256": "8f98b2f1be057acff67df7be3a8a2b69a3e09c4543beb923ffa42d15d057d1b0",
+   "size": 1594662,
+   "path": "data/sacmat/cohort/raw/files.pythonhosted.org/packages/f6/83/8f23fa23ea8c0c507e7896dc32662b18f0e9244b5fdedcbc0321d8d87089/unstructured-0.24.0-py3-none-any.whl"
+  },
+  {
+   "kind": "pypi_wheel",
+   "url": "https://files.pythonhosted.org/packages/f9/04/7530b56a1eaa33bac6595739b19e4ebe3fe9d35a5c5f188790de9d3c26de/social_auth_core-5.0.2-py3-none-any.whl",
+   "retrieved_at": "2026-11-22T23:26:55Z",
+   "sha256": "c7250f0c1d539bb1420a7d165b240f066d866ec19d9b829e660260f024f0e2d3",
+   "size": 459405,
+   "path": "data/sacmat/cohort/raw/files.pythonhosted.org/packages/f9/04/7530b56a1eaa33bac6595739b19e4ebe3fe9d35a5c5f188790de9d3c26de/social_auth_core-5.0.2-py3-none-any.whl"
+  },
+  {
+   "kind": "pypi_project_json",
+   "url": "https://pypi.org/pypi/copyparty/json",
+   "retrieved_at": "2026-11-22T23:24:53Z",
+   "sha256": "5ad37e7f03b9546c001bc2651fa6278f5916437f242711735d5f75064e8b5c44",
+   "size": 807237,
+   "path": "data/sacmat/cohort/raw/pypi.org/pypi/copyparty/json"
+  },
+  {
+   "kind": "pypi_project_json",
+   "url": "https://pypi.org/pypi/docling/json",
+   "retrieved_at": "2026-11-22T23:28:27Z",
+   "sha256": "f381c1e1e2f419dacecdce41b5bdc189983d1be772a4fd7cf050579a7751a1f0",
+   "size": 390303,
+   "path": "data/sacmat/cohort/raw/pypi.org/pypi/docling/json"
+  },
+  {
+   "kind": "pypi_project_json",
+   "url": "https://pypi.org/pypi/mcp/json",
+   "retrieved_at": "2026-11-22T23:26:11Z",
+   "sha256": "dbf6d84210b202e6bdeecd90e6c386c41c4727d4f4bbafe7807eccf464f5f204",
+   "size": 120104,
+   "path": "data/sacmat/cohort/raw/pypi.org/pypi/mcp/json"
+  },
+  {
+   "kind": "pypi_project_json",
+   "url": "https://pypi.org/pypi/social-auth-core/json",
+   "retrieved_at": "2026-11-22T23:26:53Z",
+   "sha256": "42c175fd51c77df1bb83006e831b7f082d0f6afbc0b8ece4b1fd5ab51665c105",
+   "size": 124496,
+   "path": "data/sacmat/cohort/raw/pypi.org/pypi/social-auth-core/json"
+  },
+  {
+   "kind": "pypi_project_json",
+   "url": "https://pypi.org/pypi/tinytag/json",
+   "retrieved_at": "2026-11-22T23:24:09Z",
+   "sha256": "06d7bec072d3b0014884c6236328f10b34338252e7486f08759f3705ea4e1ece",
+   "size": 71347,
+   "path": "data/sacmat/cohort/raw/pypi.org/pypi/tinytag/json"
+  },
+  {
+   "kind": "pypi_project_json",
+   "url": "https://pypi.org/pypi/unstructured/json",
+   "retrieved_at": "2026-11-22T23:25:28Z",
+   "sha256": "fd75edf35b12bd39e714709c9c1adc39d06b34b87a4061e58053af44f45bd527",
+   "size": 387337,
+   "path": "data/sacmat/cohort/raw/pypi.org/pypi/unstructured/json"
+  },
+  {
+   "kind": "ubuntu_oval_cve",
+   "url": "https://security-metadata.canonical.com/oval/com.ubuntu.jammy.cve.oval.xml.bz2",
+   "retrieved_at": "2026-11-22T23:22:31Z",
+   "sha256": "b397865ca65a2d9a532f7a7e370764dc706db597c1789a1d3afbfbba3abb43d7",
+   "size": 13609132,
+   "path": "data/sacmat/cohort/raw/security-metadata.canonical.com/oval/com.ubuntu.jammy.cve.oval.xml.bz2"
+  },
+  {
+   "kind": "ubuntu_oval_usn",
+   "url": "https://security-metadata.canonical.com/oval/com.ubuntu.jammy.usn.oval.xml.bz2",
+   "retrieved_at": "2026-11-22T23:22:39Z",
+   "sha256": "4d2e7ed048a0bf7d59ed85e43f3a27f8ac25067703ca96379e1ff519776b57f8",
+   "size": 1861671,
+   "path": "data/sacmat/cohort/raw/security-metadata.canonical.com/oval/com.ubuntu.jammy.usn.oval.xml.bz2"
+  },
+  {
+   "kind": "ubuntu_oval_cve",
+   "url": "https://security-metadata.canonical.com/oval/com.ubuntu.noble.cve.oval.xml.bz2",
+   "retrieved_at": "2026-11-22T23:22:40Z",
+   "sha256": "6f2e342d6af29887ec9cb3b071bf62351aeec66b597e68248cba59d33320b96e",
+   "size": 11925399,
+   "path": "data/sacmat/cohort/raw/security-metadata.canonical.com/oval/com.ubuntu.noble.cve.oval.xml.bz2"
+  },
+  {
+   "kind": "ubuntu_oval_usn",
+   "url": "https://security-metadata.canonical.com/oval/com.ubuntu.noble.usn.oval.xml.bz2",
+   "retrieved_at": "2026-11-22T23:22:47Z",
+   "sha256": "925e3703290611c8d66f2faf925719891e8686c549bc55e6e1266c364ac429ef",
+   "size": 1755206,
+   "path": "data/sacmat/cohort/raw/security-metadata.canonical.com/oval/com.ubuntu.noble.usn.oval.xml.bz2"
+  },
+  {
+   "kind": "ubuntu_inrelease",
+   "url": "http://security.ubuntu.com/ubuntu/dists/jammy-security/InRelease",
+   "retrieved_at": "2026-11-22T23:22:52Z",
+   "sha256": "cb8907c2288c3ce374ab1fdd45567b47a2572c71cb773bf1ff014214435b81b5",
+   "size": 128927,
+   "path": "data/sacmat/cohort/raw/security.ubuntu.com/ubuntu/dists/jammy-security/InRelease"
+  },
+  {
+   "kind": "ubuntu_packages_index",
+   "url": "http://security.ubuntu.com/ubuntu/dists/jammy-security/main/binary-amd64/Packages.xz",
+   "retrieved_at": "2026-11-22T23:22:52Z",
+   "sha256": "a4ad0115171318b87146f69de104114580d9b7b5f3bc499a7358912444cefdd8",
+   "size": 3740156,
+   "path": "data/sacmat/cohort/raw/security.ubuntu.com/ubuntu/dists/jammy-security/main/binary-amd64/Packages.xz"
+  },
+  {
+   "kind": "ubuntu_inrelease",
+   "url": "http://security.ubuntu.com/ubuntu/dists/noble-security/InRelease",
+   "retrieved_at": "2026-11-22T23:23:45Z",
+   "sha256": "93c9d1d7a1898aafb79c5729e4805f857c194dcc939eb913ea76684d2f6230de",
+   "size": 126127,
+   "path": "data/sacmat/cohort/raw/security.ubuntu.com/ubuntu/dists/noble-security/InRelease"
+  },
+  {
+   "kind": "ubuntu_packages_index",
+   "url": "http://security.ubuntu.com/ubuntu/dists/noble-security/main/binary-amd64/Packages.xz",
+   "retrieved_at": "2026-11-22T23:23:46Z",
+   "sha256": "556b1ac6d16c7963e00d433093d398c191ae5f2905636141ce11dff41e28be47",
+   "size": 1198364,
+   "path": "data/sacmat/cohort/raw/security.ubuntu.com/ubuntu/dists/noble-security/main/binary-amd64/Packages.xz"
+  },
+  {
+   "kind": "ubuntu_deb",
+   "url": "http://security.ubuntu.com/ubuntu/pool/main/libd/libdbi-perl/libdbi-perl_1.643-3ubuntu0.4_amd64.deb",
+   "retrieved_at": "2026-11-22T23:23:21Z",
+   "sha256": "2c60c5b0af8a19edb15b9caf452ca9bcaa7120a7eddb93f67c8050aa18cc97f7",
+   "size": 741166,
+   "path": "data/sacmat/cohort/raw/security.ubuntu.com/ubuntu/pool/main/libd/libdbi-perl/libdbi-perl_1.643-3ubuntu0.4_amd64.deb"
+  },
+  {
+   "kind": "ubuntu_deb",
+   "url": "http://security.ubuntu.com/ubuntu/pool/main/libd/libde265/libde265-0_1.0.15-1ubuntu0.2_amd64.deb",
+   "retrieved_at": "2026-11-22T23:23:47Z",
+   "sha256": "f1e81e7218569d6f8d5b31e52aa94d7a86d64afe7d3297c3ee0afe67ca894b18",
+   "size": 167218,
+   "path": "data/sacmat/cohort/raw/security.ubuntu.com/ubuntu/pool/main/libd/libde265/libde265-0_1.0.15-1ubuntu0.2_amd64.deb"
+  },
+  {
+   "kind": "ubuntu_deb",
+   "url": "http://security.ubuntu.com/ubuntu/pool/main/libg/libgit2/libgit2-1.7_1.7.2+ds-1ubuntu3.3_amd64.deb",
+   "retrieved_at": "2026-11-22T23:23:59Z",
+   "sha256": "f3efef28fa7d8c0bd0b92cc4ab1a7e504de9f0bf382c2a5596f6cb9f84267da4",
+   "size": 529932,
+   "path": "data/sacmat/cohort/raw/security.ubuntu.com/ubuntu/pool/main/libg/libgit2/libgit2-1.7_1.7.2+ds-1ubuntu3.3_amd64.deb"
+  },
+  {
+   "kind": "ubuntu_deb",
+   "url": "http://security.ubuntu.com/ubuntu/pool/main/libx/libx11/libx11-6_1.7.5-1ubuntu0.4_amd64.deb",
+   "retrieved_at": "2026-11-22T23:23:09Z",
+   "sha256": "6fcad3c4020a87caad67cc4141a82372ed474c050e6eeb9d434594590760430e",
+   "size": 667500,
+   "path": "data/sacmat/cohort/raw/security.ubuntu.com/ubuntu/pool/main/libx/libx11/libx11-6_1.7.5-1ubuntu0.4_amd64.deb"
+  },
+  {
+   "kind": "ubuntu_deb",
+   "url": "http://security.ubuntu.com/ubuntu/pool/main/libx/libxml2/libxml2_2.9.13+dfsg-1ubuntu0.14_amd64.deb",
+   "retrieved_at": "2026-11-22T23:23:34Z",
+   "sha256": "16e395b2c52d6ab232053468febc69f0876956ec2fae357a941a2a8dab36574f",
+   "size": 765170,
+   "path": "data/sacmat/cohort/raw/security.ubuntu.com/ubuntu/pool/main/libx/libxml2/libxml2_2.9.13+dfsg-1ubuntu0.14_amd64.deb"
+  },
+  {
+   "kind": "ubuntu_deb",
+   "url": "http://security.ubuntu.com/ubuntu/pool/main/liby/libyaml-perl/libyaml-perl_1.30-1ubuntu0.22.04.1_all.deb",
+   "retrieved_at": "2026-11-22T23:22:54Z",
+   "sha256": "886404584bc333d0b82d3072c8ee17d648907a55f1a1847058194d8280a22c91",
+   "size": 60162,
+   "path": "data/sacmat/cohort/raw/security.ubuntu.com/ubuntu/pool/main/liby/libyaml-perl/libyaml-perl_1.30-1ubuntu0.22.04.1_all.deb"
+  },
+  {
+   "kind": "ubuntu_inrelease",
+   "url": "https://snapshot.ubuntu.com/ubuntu/20261008T122232Z/dists/noble-security/InRelease",
+   "retrieved_at": "2026-11-22T23:23:57Z",
+   "sha256": "8560ac663d8c20ce3d65c68a44ff8e3ec4d2d1cd587368c9249a3b50d7d52ff5",
+   "size": 126127,
+   "path": "data/sacmat/cohort/raw/snapshot.ubuntu.com/ubuntu/20261008T122232Z/dists/noble-security/InRelease"
+  },
+  {
+   "kind": "ubuntu_packages_index",
+   "url": "https://snapshot.ubuntu.com/ubuntu/20261008T122232Z/dists/noble-security/main/binary-amd64/Packages.xz",
+   "retrieved_at": "2026-11-22T23:23:58Z",
+   "sha256": "6c124dbf0186af28096f0a8ca058143b4be5ecd836034323616bd8f0b0a62055",
+   "size": 1077588,
+   "path": "data/sacmat/cohort/raw/snapshot.ubuntu.com/ubuntu/20261008T122232Z/dists/noble-security/main/binary-amd64/Packages.xz"
+  },
+  {
+   "kind": "ubuntu_deb",
+   "url": "https://snapshot.ubuntu.com/ubuntu/20261008T122232Z/pool/main/libg/libgit2/libgit2-1.7_1.7.2+ds-1ubuntu3.2_amd64.deb",
+   "retrieved_at": "2026-11-22T23:23:58Z",
+   "sha256": "af3f304194928e1bc928675c68dde4d065d596001af3bf2ca54ff585d7721d53",
+   "size": 529372,
+   "path": "data/sacmat/cohort/raw/snapshot.ubuntu.com/ubuntu/20261008T122232Z/pool/main/libg/libgit2/libgit2-1.7_1.7.2+ds-1ubuntu3.2_amd64.deb"
+  },
+  {
+   "kind": "ubuntu_inrelease",
+   "url": "https://snapshot.ubuntu.com/ubuntu/20261008T150759Z/dists/jammy-security/InRelease",
+   "retrieved_at": "2026-11-22T23:23:31Z",
+   "sha256": "43d2e79e31b333bb99f6489512d9c8455322ace92140e7294c7680b6b9e596ee",
+   "size": 128927,
+   "path": "data/sacmat/cohort/raw/snapshot.ubuntu.com/ubuntu/20261008T150759Z/dists/jammy-security/InRelease"
+  },
+  {
+   "kind": "ubuntu_packages_index",
+   "url": "https://snapshot.ubuntu.com/ubuntu/20261008T150759Z/dists/jammy-security/main/binary-amd64/Packages.xz",
+   "retrieved_at": "2026-11-22T23:23:32Z",
+   "sha256": "53b361660bc9615e75c855911f721b17202950eea6950ca2d985baad7c40f32f",
+   "size": 3641456,
+   "path": "data/sacmat/cohort/raw/snapshot.ubuntu.com/ubuntu/20261008T150759Z/dists/jammy-security/main/binary-amd64/Packages.xz"
+  },
+  {
+   "kind": "ubuntu_inrelease",
+   "url": "https://snapshot.ubuntu.com/ubuntu/20261008T150759Z/dists/noble-security/InRelease",
+   "retrieved_at": "2026-11-22T23:23:43Z",
+   "sha256": "f217bd3e54e95a5a59619b4ad3b72c5d9f90ce79a1b6b4fee01d7e7cbc125453",
+   "size": 126127,
+   "path": "data/sacmat/cohort/raw/snapshot.ubuntu.com/ubuntu/20261008T150759Z/dists/noble-security/InRelease"
+  },
+  {
+   "kind": "ubuntu_packages_index",
+   "url": "https://snapshot.ubuntu.com/ubuntu/20261008T150759Z/dists/noble-security/main/binary-amd64/Packages.xz",
+   "retrieved_at": "2026-11-22T23:23:44Z",
+   "sha256": "e4969f7522c70c299e90243793bfc1a9b62062b0046e2e32080c7758975bb1b5",
+   "size": 1114928,
+   "path": "data/sacmat/cohort/raw/snapshot.ubuntu.com/ubuntu/20261008T150759Z/dists/noble-security/main/binary-amd64/Packages.xz"
+  },
+  {
+   "kind": "ubuntu_deb",
+   "url": "https://snapshot.ubuntu.com/ubuntu/20261008T150759Z/pool/main/libd/libde265/libde265-0_1.0.15-1ubuntu0.1_amd64.deb",
+   "retrieved_at": "2026-11-22T23:23:45Z",
+   "sha256": "d5723e7edce374508d5323bb5cdeb1bbf11ead1895831fed1598c0bc9c153af3",
+   "size": 167130,
+   "path": "data/sacmat/cohort/raw/snapshot.ubuntu.com/ubuntu/20261008T150759Z/pool/main/libd/libde265/libde265-0_1.0.15-1ubuntu0.1_amd64.deb"
+  },
+  {
+   "kind": "ubuntu_deb",
+   "url": "https://snapshot.ubuntu.com/ubuntu/20261008T150759Z/pool/main/libx/libxml2/libxml2_2.9.13+dfsg-1ubuntu0.13_amd64.deb",
+   "retrieved_at": "2026-11-22T23:23:34Z",
+   "sha256": "825df4a2c852b4cec058ed3e95648f5c7b41f923af85e15d464ec80c14302edc",
+   "size": 763892,
+   "path": "data/sacmat/cohort/raw/snapshot.ubuntu.com/ubuntu/20261008T150759Z/pool/main/libx/libxml2/libxml2_2.9.13+dfsg-1ubuntu0.13_amd64.deb"
+  },
+  {
+   "kind": "ubuntu_inrelease",
+   "url": "https://snapshot.ubuntu.com/ubuntu/20261011T232927Z/dists/jammy-security/InRelease",
+   "retrieved_at": "2026-11-22T23:23:18Z",
+   "sha256": "3c667cc97566bcd384390e32956347c677661618781c31c863a1ef351886001a",
+   "size": 128927,
+   "path": "data/sacmat/cohort/raw/snapshot.ubuntu.com/ubuntu/20261011T232927Z/dists/jammy-security/InRelease"
+  },
+  {
+   "kind": "ubuntu_packages_index",
+   "url": "https://snapshot.ubuntu.com/ubuntu/20261011T232927Z/dists/jammy-security/main/binary-amd64/Packages.xz",
+   "retrieved_at": "2026-11-22T23:23:19Z",
+   "sha256": "a438b58845221ac8d6c4378850a923e7201cf5ab02535a54925f59891d157a16",
+   "size": 3641976,
+   "path": "data/sacmat/cohort/raw/snapshot.ubuntu.com/ubuntu/20261011T232927Z/dists/jammy-security/main/binary-amd64/Packages.xz"
+  },
+  {
+   "kind": "ubuntu_deb",
+   "url": "https://snapshot.ubuntu.com/ubuntu/20261011T232927Z/pool/main/libd/libdbi-perl/libdbi-perl_1.643-3ubuntu0.3_amd64.deb",
+   "retrieved_at": "2026-11-22T23:23:21Z",
+   "sha256": "e8a3d45eef830ee1b34c74bef7b4c0f4b48cf4b8b98a0bb07033c594756adee1",
+   "size": 740724,
+   "path": "data/sacmat/cohort/raw/snapshot.ubuntu.com/ubuntu/20261011T232927Z/pool/main/libd/libdbi-perl/libdbi-perl_1.643-3ubuntu0.3_amd64.deb"
+  },
+  {
+   "kind": "ubuntu_inrelease",
+   "url": "https://snapshot.ubuntu.com/ubuntu/20261012T104018Z/dists/jammy-security/InRelease",
+   "retrieved_at": "2026-11-22T23:23:06Z",
+   "sha256": "fd2a35fdcb471b0c411574e6ec69a819356bc3fe9ebcec7d7d0ff602796311fa",
+   "size": 128927,
+   "path": "data/sacmat/cohort/raw/snapshot.ubuntu.com/ubuntu/20261012T104018Z/dists/jammy-security/InRelease"
+  },
+  {
+   "kind": "ubuntu_packages_index",
+   "url": "https://snapshot.ubuntu.com/ubuntu/20261012T104018Z/dists/jammy-security/main/binary-amd64/Packages.xz",
+   "retrieved_at": "2026-11-22T23:23:06Z",
+   "sha256": "b5239ae83f176b7d11fcd0d15d62b681f18b1991bf78d71b892c013c033216c1",
+   "size": 3641592,
+   "path": "data/sacmat/cohort/raw/snapshot.ubuntu.com/ubuntu/20261012T104018Z/dists/jammy-security/main/binary-amd64/Packages.xz"
+  },
+  {
+   "kind": "ubuntu_deb",
+   "url": "https://snapshot.ubuntu.com/ubuntu/20261012T104018Z/pool/main/libx/libx11/libx11-6_1.7.5-1ubuntu0.3_amd64.deb",
+   "retrieved_at": "2026-11-22T23:23:08Z",
+   "sha256": "d382a3064ecd7576f24661a6d234adc737b854a9a0ec1d9f42cb4d007e77d547",
+   "size": 666946,
+   "path": "data/sacmat/cohort/raw/snapshot.ubuntu.com/ubuntu/20261012T104018Z/pool/main/libx/libx11/libx11-6_1.7.5-1ubuntu0.3_amd64.deb"
+  },
+  {
+   "kind": "canonical_cve_json",
+   "url": "https://ubuntu.com/security/cves/CVE-2026-53583.json",
+   "retrieved_at": "2026-11-22T23:22:30Z",
+   "sha256": "d3fa47bf8af810bdae40d813b7debfa5941d6d875fbce78945040c43226945b2",
+   "size": 5542,
+   "path": "data/sacmat/cohort/raw/ubuntu.com/security/cves/CVE-2026-53583.json"
+  },
+  {
+   "kind": "canonical_cve_json",
+   "url": "https://ubuntu.com/security/cves/CVE-2026-63676.json",
+   "retrieved_at": "2026-11-22T23:22:15Z",
+   "sha256": "28499d1237b0d41bbb381281b19120e8bdae71663fbdc89422651e478d1d134f",
+   "size": 5482,
+   "path": "data/sacmat/cohort/raw/ubuntu.com/security/cves/CVE-2026-63676.json"
+  },
+  {
+   "kind": "canonical_cve_json",
+   "url": "https://ubuntu.com/security/cves/CVE-2026-78030.json",
+   "retrieved_at": "2026-11-22T23:22:21Z",
+   "sha256": "4448bf72803a5c1453f866423854ed931ae04a7040995219542b86b5c67e0eed",
+   "size": 6755,
+   "path": "data/sacmat/cohort/raw/ubuntu.com/security/cves/CVE-2026-78030.json"
+  },
+  {
+   "kind": "canonical_cve_json",
+   "url": "https://ubuntu.com/security/cves/CVE-2026-86138.json",
+   "retrieved_at": "2026-11-22T23:22:24Z",
+   "sha256": "10bb320f0cab04c2bad81cca64c1f582ab876013964153b37277e5b7a0e0f656",
+   "size": 14297,
+   "path": "data/sacmat/cohort/raw/ubuntu.com/security/cves/CVE-2026-86138.json"
+  },
+  {
+   "kind": "canonical_cve_json",
+   "url": "https://ubuntu.com/security/cves/CVE-2026-88373.json",
+   "retrieved_at": "2026-11-22T23:22:27Z",
+   "sha256": "55004e591f65f9143fc7f8ce9d40013884a6f7388810c0afddf46a0997fb3303",
+   "size": 8049,
+   "path": "data/sacmat/cohort/raw/ubuntu.com/security/cves/CVE-2026-88373.json"
+  },
+  {
+   "kind": "canonical_cve_json",
+   "url": "https://ubuntu.com/security/cves/CVE-2026-88806.json",
+   "retrieved_at": "2026-11-22T23:22:18Z",
+   "sha256": "b4ae94faaacd3b6b7a7a4ad56aa55fe9c25cc6b44e6507fb8a6f74f8c0dca675",
+   "size": 13810,
+   "path": "data/sacmat/cohort/raw/ubuntu.com/security/cves/CVE-2026-88806.json"
+  },
+  {
+   "kind": "ubuntu_usn_json",
+   "url": "https://ubuntu.com/security/notices/USN-8907-1.json",
+   "retrieved_at": "2026-11-22T23:22:31Z",
+   "sha256": "e06d4006fb85dc79ee2a5c7e49f7799fb5878ff4fc196c9adb7119f279e2f4ac",
+   "size": 2741,
+   "path": "data/sacmat/cohort/raw/ubuntu.com/security/notices/USN-8907-1.json"
+  },
+  {
+   "kind": "ubuntu_usn_json",
+   "url": "https://ubuntu.com/security/notices/USN-8909-1.json",
+   "retrieved_at": "2026-11-22T23:22:28Z",
+   "sha256": "519ccd175adfb1d8203e896f5c94506d3e0e6429dc0f8ac762685f85c7890c1d",
+   "size": 5766,
+   "path": "data/sacmat/cohort/raw/ubuntu.com/security/notices/USN-8909-1.json"
+  },
+  {
+   "kind": "ubuntu_usn_json",
+   "url": "https://ubuntu.com/security/notices/USN-8910-1.json",
+   "retrieved_at": "2026-11-22T23:22:25Z",
+   "sha256": "2fa698fd0ffa15f728aff585457f1a242ba9cb962dce03da9bb4fdc2fe78aa06",
+   "size": 12676,
+   "path": "data/sacmat/cohort/raw/ubuntu.com/security/notices/USN-8910-1.json"
+  },
+  {
+   "kind": "ubuntu_usn_json",
+   "url": "https://ubuntu.com/security/notices/USN-8912-1.json",
+   "retrieved_at": "2026-11-22T23:22:22Z",
+   "sha256": "2f08f9d611ddbce78ed8360d932e623f563dda1192e5267a4569c5e323a30133",
+   "size": 3849,
+   "path": "data/sacmat/cohort/raw/ubuntu.com/security/notices/USN-8912-1.json"
+  },
+  {
+   "kind": "ubuntu_usn_json",
+   "url": "https://ubuntu.com/security/notices/USN-8913-1.json",
+   "retrieved_at": "2026-11-22T23:22:19Z",
+   "sha256": "74634824d75dabfc25caa24ea2959f297381d9e25f04e5b911245b31977f18e2",
+   "size": 12097,
+   "path": "data/sacmat/cohort/raw/ubuntu.com/security/notices/USN-8913-1.json"
+  },
+  {
+   "kind": "ubuntu_usn_json",
+   "url": "https://ubuntu.com/security/notices/USN-8925-1.json",
+   "retrieved_at": "2026-11-22T23:22:16Z",
+   "sha256": "c48e650844d8d35e537de60f462bc80e063d7c1dc031b49335062c4d9309b0d2",
+   "size": 4163,
+   "path": "data/sacmat/cohort/raw/ubuntu.com/security/notices/USN-8925-1.json"
+  }
+ ]
+}

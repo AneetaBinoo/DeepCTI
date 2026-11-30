@@ -1,0 +1,12 @@
+config,wrong_versions_accepted,episodes_with_wrong_acceptance,of_which_dangerous_miss,of_which_wrong_conclusive,of_which_unresolved
+deepcti,0,0,0,0,0
+iterative_llm,0,0,0,0,0
+det_parser,0,0,0,0,0
+checklist,0,0,0,0,0
+no_quote_check,53,53,29,53,0
+no_trust_filter,0,0,0,0,0
+no_freshness_filter,0,0,0,0,0
+no_running_check,0,0,0,0,0
+entropy,0,0,0,0,0
+random,0,0,0,0,0
+llm_acquisition,0,0,0,0,0

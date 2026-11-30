@@ -1,0 +1,12 @@
+config,stage_checks,stage_matches,unsupported_conclusive_stage_outputs,model_calls,calls_extraction,calls_extraction_repair,calls_acquisition,calls_iterative,belnap_disagreements
+deepcti,1980,1968,0,293,240,53,0,0,0
+iterative_llm,1980,1631,344,3434,0,0,0,3434,0
+det_parser,1980,1980,0,0,0,0,0,0,0
+checklist,1980,1968,0,293,240,53,0,0,0
+no_quote_check,1980,1927,53,240,240,0,0,0,0
+no_trust_filter,1980,1788,180,293,240,53,0,0,0
+no_freshness_filter,1980,1788,180,293,240,53,0,0,0
+no_running_check,1980,1908,60,293,240,53,0,0,0
+entropy,1980,1968,0,293,240,53,0,0,0
+random,1980,1693,0,293,240,53,0,0,0
+llm_acquisition,1980,1968,0,1517,240,53,1224,0,0

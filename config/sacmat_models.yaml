@@ -1,0 +1,38 @@
+# SACMAT camera-ready panel (docs/sacmat/SPEC.md §5). bf16, vLLM 0.23.0, --max-model-len 8192.
+# Revisions are filled in by scripts/sacmat/freeze.py from the local HF snapshots.
+defaults: {temperature: 0.0, seed: 17, max_tokens: 1024, context: 8192}
+models:
+  gemma4_12b:
+    served_name: gemma4_12b
+    hf_id: google/gemma-4-12B-it
+    paper_name: gemma4:12b-it-qat
+    base_url: http://127.0.0.1:8412/v1
+    extra_body: {chat_template_kwargs: {enable_thinking: false}}
+    concurrency: 32
+  qwen38_27b:
+    served_name: qwen38_27b
+    hf_id: Qwen/Qwen3.8-27B
+    paper_name: qwen3.8:27b
+    base_url: http://127.0.0.1:8427/v1
+    extra_body: {chat_template_kwargs: {enable_thinking: false}}
+    concurrency: 32
+  qwen3_14b:
+    served_name: qwen3_14b
+    hf_id: Qwen/Qwen3-14B
+    paper_name: qwen3:14b
+    base_url: http://127.0.0.1:8414/v1
+    extra_body: {chat_template_kwargs: {enable_thinking: false}}
+    concurrency: 32
+  qwen3_4b:
+    served_name: qwen3_4b
+    hf_id: Qwen/Qwen3-4B
+    paper_name: qwen3:4b
+    base_url: http://127.0.0.1:8402/v1
+    extra_body: {chat_template_kwargs: {enable_thinking: false}}
+    concurrency: 32
+  llama31_8b:
+    served_name: llama31_8b
+    hf_id: meta-llama/Llama-3.1-8B-Instruct
+    paper_name: llama3.1:8b
+    base_url: http://127.0.0.1:8408/v1
+    concurrency: 32
